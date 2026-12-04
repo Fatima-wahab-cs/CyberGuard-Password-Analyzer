@@ -1,66 +1,28 @@
-print("=" * 40)
-print("       WELCOME TO CYBERGUARD")
-print("     PASSWORD SECURITY ANALYZER")
-print("=" * 40)
+# CyberGuard – Password Security Analyzer
 
-# Function 1: Check password length
-def check_length(password):
-    return len(password)
+## About the Project
+CyberGuard is a beginner-level Python project developed for educational purposes. It analyzes basic password characteristics and provides feedback.
 
-# Function 2: Check uppercase letters
-def check_uppercase(password):
-    return any(char.isupper() for char in password)
+## Features
+- Checks password length.
+- Detects uppercase and lowercase letters.
+- Identifies numbers and special characters.
+- Provides basic feedback.
 
-# Function 3: Check lowercase letters
-def check_lowercase(password):
-    return any(char.islower() for char in password)
+## Technologies Used
+- Python
+- GitHub
 
-# Function 4: Check numbers
-def check_number(password):
-    return any(char.isdigit() for char in password)
+## Concepts I Learned
+- Python functions
+- If-else statements
+- Logical operators
+- String methods
+- Loops
+- Testing and debugging
 
-# Function 5: Check special characters
-def check_special(password):
-    return any(not char.isalnum() for char in password)
+## Limitations
+This is an educational project, not a professional security tool. It does not guarantee password security or check data breaches. It does not store or encrypt passwords. Only fictional sample passwords should be used.
 
-
-# Get a fictional sample password
-password = input("Enter a sample password (not your real password): ")
-
-# Call all five functions
-length = check_length(password)
-has_uppercase = check_uppercase(password)
-has_lowercase = check_lowercase(password)
-has_number = check_number(password)
-has_special = check_special(password)
-
-# Display results
-print("\n" + "=" * 40)
-print("          PASSWORD REPORT")
-print("=" * 40)
-print("Number of characters:", length)
-print("Contains uppercase:", has_uppercase)
-print("Contains lowercase:", has_lowercase)
-print("Contains numbers:", has_number)
-print("Contains special characters:", has_special)
-# Check password length
-if length >= 8:
-    print("Length feedback: Acceptable")
-else:
-    print("Length feedback: Too short")
-
-
-# Check character variety
-if has_uppercase and has_lowercase and has_number and has_special:  
-    print("Character variety: Good")
-else:
-    print("Character variety: Needs improvement")
-
-
-# Overall assessment
-if length >= 8 and has_uppercase and has_lowercase and has_number and has_special:
-    print("Password assessment: Meets basic checks")
-else:
-    print("Password assessment: Some checks are missing")
-print("=" * 40) 
-
+## Future Improvements
+I plan to improve this project as I learn more about Python and cybersecurity.
